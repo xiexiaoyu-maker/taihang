@@ -1,0 +1,240 @@
+.merchant-map {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.merchant-map h1 {
+  color: var(--taihang-primary);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.filter-btn {
+  background: var(--taihang-light);
+  color: var(--taihang-primary);
+  padding: 0.8rem 1.5rem;
+  border: 2px solid var(--taihang-primary);
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background: var(--taihang-primary);
+  color: white;
+}
+
+.merchant-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.map-container {
+  height: 600px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.map-placeholder h3 {
+  color: var(--taihang-primary);
+  margin-bottom: 1rem;
+}
+
+.map-placeholder p {
+  color: #666;
+}
+
+.merchant-list {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.merchant-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  display: flex;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.merchant-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.merchant-image {
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+}
+
+.merchant-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.merchant-info {
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.merchant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.merchant-header h3 {
+  color: var(--taihang-primary);
+  margin: 0;
+}
+
+.rating {
+  background: var(--taihang-light);
+  color: var(--taihang-primary);
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-weight: bold;
+}
+
+.merchant-description {
+  margin-bottom: 0.5rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.merchant-address {
+  margin-bottom: 1rem;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.specialties {
+  margin-bottom: 1rem;
+}
+
+.specialties h4 {
+  margin: 0 0 0.5rem 0;
+  color: var(--taihang-primary);
+  font-size: 0.9rem;
+}
+
+.specialties ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.specialties li {
+  margin-bottom: 0.2rem;
+  color: #555;
+}
+
+.coupon {
+  background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+  padding: 0.8rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coupon-code {
+  font-weight: bold;
+  color: #d63031;
+  font-size: 1.1rem;
+}
+
+.coupon-desc {
+  color: #636e72;
+  font-size: 0.9rem;
+}
+
+.merchant-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.merchant-actions .btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.merchant-actions .btn:first-child {
+  background: var(--taihang-primary);
+  color: white;
+}
+
+.merchant-actions .btn:first-child:hover {
+  background: #5b2f00;
+}
+
+.merchant-actions .btn-secondary {
+  background: var(--taihang-light);
+  color: var(--taihang-primary);
+  border: 2px solid var(--taihang-primary);
+}
+
+.merchant-actions .btn-secondary:hover {
+  background: var(--taihang-primary);
+  color: white;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: var(--taihang-primary);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .merchant-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .map-container {
+    height: 400px;
+  }
+  
+  .merchant-card {
+    flex-direction: column;
+  }
+  
+  .merchant-image {
+    width: 100%;
+    height: 200px;
+  }
+}
